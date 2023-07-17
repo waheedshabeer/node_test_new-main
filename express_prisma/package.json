@@ -6,7 +6,7 @@
   "scripts": {
     "prestart": "prisma generate",
     "pretest": "prisma generate",
-    "start": "nodemon",
+    "start": "node init && nodemon",
     "typeorm": "typeorm-ts-node-commonjs",
     "migrate": "prisma generate && ts-node prisma/cli/migration-up.ts",
     "migrate:down": "ts-node prisma/cli/migration-down.ts",

@@ -4,7 +4,7 @@
   "description": "NodeJs/TypeScript test",
   "main": "index.js",
   "scripts": {
-    "start": "nodemon",
+    "start": "node init && nodemon",
     "typeorm": "typeorm-ts-node-commonjs",
     "migrate": "npm run typeorm migration:run -- -d src/conf/migration-config.ts -t=false",
     "test": "jest --detectOpenHandles",
